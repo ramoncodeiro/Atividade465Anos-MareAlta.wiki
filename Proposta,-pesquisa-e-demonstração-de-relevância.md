@@ -1,0 +1,8 @@
+Proposta da aplicação
+O nosso aplicativo tem como objetivo informar os usuários que vão utiliza-lo sobre o litoral do estado de São Paulo. Por enquanto, o aplicativo só fala sobre Guarujá, Santos, Ubatuba, São Sebastião. Cada cidade tem 3 tópicos: Sua história, Locais para visitar e Hotéis para ficar.
+
+Justificativa
+O nosso aplicativo é relevante para a área de história e economia. História/Educação, pois explica a história das cidades litorâneas de São Paulo, demonstrando a ação portuguesa nos primeiros séculos do Brasil e a importância dos indígenas para a construção étnica-social das cidades. Também contribui para a Economia, porque o aplicativo o turismo ao recomendar locais para visitar em diversas cidades, além de apresentar hotéis com preços acessíveis, movimentando dinheiro e trazendo visitantes a quatro cidades litorâneas, ajudando o comércio local com vendas.
+
+Referências
+https://pt.m.wikipedia.org/wiki/Ubatuba, https://www.hotelcoquille.com/ubatuba, https://pt.m.wikipedia.org/wiki/Santos, https://www.mpd.com.br/guia-de-bairros/sp/santos, [https://pt.m.wikipedia.org/wiki/Guarujá](https://pt.m.wikipedia.org/wiki/Guaruj%C3%A1), https://cidades.ibge.gov.br/brasil/sp/guaruja/historico, [https://pt.m.wikipedia.org/wiki/São_Sebastião_(São_Paulo)](https://pt.m.wikipedia.org/wiki/S%C3%A3o_Sebasti%C3%A3o_(S%C3%A3o_Paulo)), https://guia.melhoresdestinos.com.br/saosebastiao-239-c.html.
